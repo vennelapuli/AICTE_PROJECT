@@ -1,5 +1,4 @@
-from dotenv import load_dotenv
-load_dotenv()
+
 
 import streamlit as st
 import os
@@ -234,4 +233,5 @@ with tab4:
 
                 st.subheader("Generated Recipe")
                 st.markdown(response)
+
 
